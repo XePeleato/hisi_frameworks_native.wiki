@@ -79,7 +79,7 @@ I tried to modify **boolean_operation** so it would treat every negative rectang
 
 Also, when HwComposer crashes we notice that it can crash either as I explained above, or like this:
 
-Last message before crashing: hwcomposer: setSource:99: areaInfo->mRect l/t/r/b 0/0/720/1280
+Last message before crashing:` hwcomposer: setSource:99: areaInfo->mRect l/t/r/b 0/0/720/1280`
 Backtrace:
 
 `00 pc 000000000002b95c  /system/lib64/hw/hwcomposer.hi6210sft.so (_ZN12Hi62xxCommon12detectLayersEPK11hwc_layer_1P8hwcLayeri+80)`
