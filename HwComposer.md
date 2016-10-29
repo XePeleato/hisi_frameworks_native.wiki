@@ -76,3 +76,16 @@ I tried to modify **boolean_operation** so it would treat every negative rectang
 `//After this it computes a couple of valid rectangles and then fails, but I have removed them because it isn't relevant.
 `F libc    : Fatal signal 11 (SIGSEGV), code 1, fault addr 0xff in tid 3801 (surfaceflinger)`
 
+
+Also, when HwComposer crashes we notice that it can crash either as I explained above, or like this:
+
+Last message before crashing: hwcomposer: setSource:99: areaInfo->mRect l/t/r/b 0/0/720/1280
+Backtrace:
+
+`00 pc 000000000002b95c  /system/lib64/hw/hwcomposer.hi6210sft.so (_ZN12Hi62xxCommon12detectLayersEPK11hwc_layer_1P8hwcLayeri+80)`
+
+`01 pc 000000000002c494  /system/lib64/hw/hwcomposer.hi6210sft.so (_ZN12Hi62xxCommon15setNormalRegionEPK12HwcLayerInfoP8hwcLayerP8ade_rectiii+152)`
+
+`02 pc 000000000002d858  /system/lib64/hw/hwcomposer.hi6210sft.so (_ZN13Hi62xxOverlay9setSourceEPK12HwcLayerInfoPK12_hwcAreaInfo+316)`
+
+`03 pc 000000000001bb04  /system/lib64/hw/hwcomposer.hi6210sft.so (_ZN10HwcDisplay11SetHardwareEP11HwcCompInfo+1172)`
