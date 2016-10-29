@@ -1,4 +1,4 @@
-This service has been a headache for nearly everyone, and we are going to fix it once and for good. I'll write a brief description of my research:
+This service has been a headache for nearly everyone, and we are going to fix it once and for good. I'll write a (not so) brief description of my research:
 
 
 Including hwcomposer.hixxxx.so on AOSP or CM results in a bootloop, and we can retrieve the errors via logcat:
